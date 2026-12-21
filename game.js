@@ -460,15 +460,7 @@ function draw() {
   drawHeats();
 
   // Solar penumbras
-  for (const pen of penumbras) {
-    ctx.beginPath();
-    ctx.arc(pen.x, pen.y, pen.r, 0, Math.PI * 2);
-    ctx.fillStyle = "rgba(239, 68, 68, 0.85)";
-    ctx.fill();
-    ctx.lineWidth = 3;
-    ctx.strokeStyle = "#fecaca";
-    ctx.stroke();
-  }
+  drawPenumbras();
 
   // Player
   if (invulnTimer <= 0 || Math.floor(invulnTimer * 10) % 2 === 0) {
