@@ -416,11 +416,7 @@ function drawBackground() {
 }
 
 function draw() {
-  ctx.fillStyle = "#07060f";
-  ctx.fillRect(0, 0, W, H);
-  ctx.strokeStyle = "#312859";
-  ctx.lineWidth = 10;
-  ctx.strokeRect(5, 5, W - 10, H - 10);
+  drawBackground();
 
   // Platforms
   for (const p of platforms) {
