@@ -25,3 +25,8 @@
 4. **Level 4: Eclipse Gallery** — 5 heat sources and 2 fast penumbras.
 5. **Level 5: Penumbra Spire** — 5 heat sources and 3 solar penumbras.
 6. **Level 6: Solar Eclipse Finale** — Final chamber with 6 heat sources and 3 fast penumbras.
+
+## Features
+- 6 progressive observatory levels
+- Unstable floor tiles that crumble 2s after stepping
+- High score saved locally via `localStorage`
