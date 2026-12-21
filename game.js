@@ -423,6 +423,11 @@ function drawPlatforms() {
     ctx.strokeStyle = p.unstable ? "#fdba74" : "#6d28d9";
     ctx.lineWidth = 2;
     ctx.strokeRect(p.x, p.y, p.w, p.h);
+
+    if (p.unstable && p.crumbleTimer > 0) {
+      ctx.fillStyle = "#fef08a";
+      ctx.fillRect(p.x, p.y + p.h - 4, p.w * (p.crumbleTimer / 2.0), 4);
+    }
   }
 }
 
