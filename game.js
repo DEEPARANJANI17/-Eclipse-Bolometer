@@ -430,14 +430,7 @@ function draw() {
   drawBackground();
 
   // Platforms
-  for (const p of platforms) {
-    if (p.broken) continue;
-    ctx.fillStyle = p.unstable ? (p.crumbleTimer > 0 ? "#f97316" : "#7c2d12") : "#312859";
-    ctx.fillRect(p.x, p.y, p.w, p.h);
-    ctx.strokeStyle = p.unstable ? "#fdba74" : "#6d28d9";
-    ctx.lineWidth = 2;
-    ctx.strokeRect(p.x, p.y, p.w, p.h);
-  }
+  drawPlatforms();
 
   // Heat sources
   for (const h of heats) {
