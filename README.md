@@ -30,3 +30,6 @@
 - 6 progressive observatory levels
 - Unstable floor tiles that crumble 2s after stepping
 - High score saved locally via `localStorage`
+
+## Status
+Active development — 6 playable levels ready.
