@@ -473,13 +473,7 @@ function draw() {
   drawPenumbras();
 
   // Player
-  if (invulnTimer <= 0 || Math.floor(invulnTimer * 10) % 2 === 0) {
-    ctx.fillStyle = "#38bdf8";
-    ctx.fillRect(player.x, player.y, player.w, player.h);
-    ctx.strokeStyle = "#e0f2fe";
-    ctx.lineWidth = 2;
-    ctx.strokeRect(player.x, player.y, player.w, player.h);
-  }
+  drawPlayer();
 
   // Level banner
   ctx.fillStyle = "rgba(7, 6, 15, 0.8)";
