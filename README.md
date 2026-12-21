@@ -5,6 +5,12 @@
 **Implementation:** Single-screen 2D HTML5 Canvas & JavaScript  
 **Core Mechanic:** Map hidden heat sources across dark observatory chambers while unstable floor tiles crumble 2 seconds after being stepped on.
 
+## How to Play
+1. Open `index.html` in any modern web browser.
+2. Move with `A`/`D` or Left/Right Arrows and jump with `W`/Up/`Space`.
+3. Touch all golden heat sources to map them.
+4. Don't stand on unstable orange tiles for more than 2 seconds, and dodge red solar penumbras!
+
 ## Controls
 - **A / D or Left / Right**: Move
 - **W / Up / Space**: Jump
