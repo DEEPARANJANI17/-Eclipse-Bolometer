@@ -452,6 +452,11 @@ function drawPenumbras() {
     ctx.lineWidth = 3;
     ctx.strokeStyle = "#fecaca";
     ctx.stroke();
+
+    ctx.beginPath();
+    ctx.arc(pen.x, pen.y, pen.r * 0.45, 0, Math.PI * 2);
+    ctx.fillStyle = "#450a0a";
+    ctx.fill();
   }
 }
 
