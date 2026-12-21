@@ -435,6 +435,11 @@ function drawHeats() {
     ctx.lineWidth = 3;
     ctx.strokeStyle = h.mapped ? "#bbf7d0" : "#fde68a";
     ctx.stroke();
+
+    ctx.beginPath();
+    ctx.arc(h.x, h.y, h.r * 0.4, 0, Math.PI * 2);
+    ctx.fillStyle = h.mapped ? "#dcfce7" : "#fef3c7";
+    ctx.fill();
   }
 }
 
