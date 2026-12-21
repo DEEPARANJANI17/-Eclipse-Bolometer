@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>G1256: Eclipse Bolometer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="game-wrapper">
+    <header class="hud-bar">
+      <div class="hud-title">
+        <span class="badge" title="Game ID: G1256">G1256</span>
+        <h1>Eclipse Bolometer</h1>
+        <span class="badge-diff" title="Difficulty: Easy">Easy</span>
+      </div>
+      <div class="hud-stats">
+        <div class="stat" title="Current Level"><span class="label">Level:</span> <span id="hud-level">1 / 6</span></div>
+        <div class="stat" title="Mapped Heat Sources"><span class="label">Heat:</span> <span id="hud-heat">0 / 0</span></div>
+        <div class="stat" title="Remaining Time"><span class="label">Time:</span> <span id="hud-time">--</span></div>
+        <div class="stat" title="Remaining Lives"><span class="label">Lives:</span> <span id="hud-lives">3</span></div>
+        <div class="stat" title="Current Score"><span class="label">Score:</span> <span id="hud-score">0</span></div>
+      </div>
+      <button id="btn-restart" class="btn-restart" title="Restart Level (R)">Restart</button>
+    </header>
+
+    <div class="canvas-container">
+      <canvas id="gameCanvas" width="800" height="520" aria-label="Eclipse Bolometer 2D Game Canvas"></canvas>
+
+      <div id="overlay" class="overlay">
+        <div class="overlay-card">
+          <h2 id="overlay-title">Eclipse Bolometer</h2>
+          <p id="overlay-subtitle">Map hidden heat sources across dark observatory chambers!</p>
+          <p id="overlay-instructions" class="instructions">
+            Move with <strong>A / D</strong> or <strong>Left / Right</strong>, Jump with <strong>W / Up / Space</strong>.<br />
+            Touch <strong>hidden heat sources</strong> to map them.<br />
+            Watch out: <strong>unstable tiles</strong> crumble 2 seconds after you step on them!<br />
+            Avoid creeping <strong>solar penumbras</strong>!
+          </p>
+          <button id="btn-action" class="btn-primary" title="Start or Continue">Start Game</button>
+        </div>
+      </div>
+    </div>
+
+    <footer class="controls-hint">
+      <span>Move: <strong>A / D</strong> or <strong>Arrows</strong></span>
+      <span>•</span>
+      <span>Jump: <strong>W / Up / Space</strong></span>
+      <span>•</span>
+      <span>Pause: <strong>P</strong></span>
+      <span>•</span>
+      <span>Restart: <strong>R</strong></span>
+    </footer>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
