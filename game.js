@@ -445,15 +445,7 @@ function draw() {
   drawPlatforms();
 
   // Heat sources
-  for (const h of heats) {
-    ctx.beginPath();
-    ctx.arc(h.x, h.y, h.r, 0, Math.PI * 2);
-    ctx.fillStyle = h.mapped ? "#4ade80" : "#f59e0b";
-    ctx.fill();
-    ctx.lineWidth = 3;
-    ctx.strokeStyle = h.mapped ? "#bbf7d0" : "#fde68a";
-    ctx.stroke();
-  }
+  drawHeats();
 
   // Solar penumbras
   for (const pen of penumbras) {
