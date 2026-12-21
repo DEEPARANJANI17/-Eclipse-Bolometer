@@ -494,6 +494,14 @@ function loop(now) {
   update(dt);
   draw();
   requestAnimationFrame(loop);
+
+if (bestScore > 0) {
+  overlaySubtitle.textContent = `Map hidden heat sources across dark observatory chambers! (Best: ${bestScore})`;
+}
 }
 
 requestAnimationFrame(loop);
+
+if (bestScore > 0) {
+  overlaySubtitle.textContent = `Map hidden heat sources across dark observatory chambers! (Best: ${bestScore})`;
+}
